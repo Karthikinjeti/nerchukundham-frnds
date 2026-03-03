@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nerchukundham Frnds – 6 Months</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--bg:#164A41;
+--card-glass:rgba(255,255,255,0.08);
+--card-border:rgba(255,255,255,0.15);
+--accent:#F1B24A;
+--soft:#9DC88D;
+--text:#FFFFFF;
+--sub:rgba(255,255,255,0.75);
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Plus Jakarta Sans',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+background:
+linear-gradient(rgba(22,74,65,0.7), rgba(22,74,65,0.8)),
+url("");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+background-repeat:no-repeat;
+color:var(--text);
+min-height:100vh;
+}
+
+/* NAVBAR GLASS */
+nav{
+position:fixed;
+top:0;
+left:0;
+right:0;
+height:70px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+-webkit-backdrop-filter:blur(15px);
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 60px;
+border-bottom:1px solid var(--card-border);
+z-index:1000;
+}
+
+nav a{
+color:var(--sub);
+text-decoration:none;
+margin-left:25px;
+font-weight:600;
+transition:0.3s;
+}
+
+nav a:hover{
+color:var(--accent);
+}
+
+/* SECTIONS */
+section{
+padding:140px 100px;
+min-height:100vh;
+}
+
+/* HERO SECTION */
+.hero{
+position:relative;
+height:600px;   /* 🔥 You can change this size */
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+overflow:hidden;
+}
+
+.hero h1{
+font-size:64px;
+font-weight:800;
+background:linear-gradient(90deg,#ffffff,#9DC88D);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:25px;
+}
+
+.hero-video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.hero-overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55); /* 🔥 Adjust darkness */
+z-index:-1;
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+/* GLASS CARDS */
+.card{
+background:var(--card-glass);
+border:1px solid var(--card-border);
+padding:35px;
+border-radius:20px;
+margin-bottom:40px;
+backdrop-filter:blur(20px);
+-webkit-backdrop-filter:blur(20px);
+box-shadow:0 15px 35px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 45px rgba(0,0,0,0.4);
+}
+
+/* HEADINGS */
+h2{
+margin-bottom:25px;
+font-size:42px;
+color:var(--soft);
+}
+
+h3{
+margin-bottom:12px;
+}
+
+ul{
+margin-left:20px;
+margin-bottom:25px;
+}
+
+p{
+color:var(--sub);
+margin-bottom:20px;
+line-height:1.7;
+}
+
+.step-title{
+font-size:30px;
+margin-bottom:10px;
+color:var(--accent);
+}
+
+.days{
+color:#ffffff;
+font-weight:700;
+margin-bottom:20px;
+opacity:0.9;
+}
+
+/* IMAGES */
+img{
+width:100%;
+max-width:650px;
+height:350px;
+object-fit:cover;
+border-radius:18px;
+margin:30px 0;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+transition:0.4s;
+}
+
+img:hover{
+transform:scale(1.03);
+}
+
+/* BUTTON STYLE */
+button{
+background:var(--accent);
+color:#164A41;
+border:none;
+padding:12px 22px;
+border-radius:30px;
+font-weight:700;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div><b>Nerchukundham Frnds✊</b></div>
+<div>
+<a href="#python">Python</a>
+<a href="#DSA">DSA</a>
+<a href="#Machine Learning">Machine Learning</a>
+<a href="#Deep Learning">Deep Learning</a>
+<a href="#LLM">NLP & GenAI &LLMs</a>
+<a href="#MLops">MLOps</a>
+<a href="#VectorDatabase">Vector Database </a>
+<a href="#AI Agents">Ai Agents</a>
+<a href="#Projects">Projects</a>
+<a href="#Team">Team</a>
+</div>
+</nav>
+
+<section class="hero">
+
+<!-- Background Video -->
+<video autoplay muted loop playsinline class="hero-video">
+    <source src="https://v1.pinimg.com/videos/mc/720p/a0/1b/18/a01b18fddaa1d8db03faa0f0251ac2a1.mp4" type="video/mp4">
+</video>
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+    <h1>Become AI Engineer in 6 Months</h1>
+    <p>#Kalisi Kastapadham Prndss.........</p>
+</div>
+
+</section>
+
+<section id="python">
+<h2 class="step-title"> 🚀Target 1: Master Python</h2>
+<div class="days">Duration: 6 Weeks • 3 Hours/Day</div>
+
+<!-- Small Video Preview -->
+<div style="
+  margin:20px 0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  max-width:800px;
+">
+  <video 
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    style="width:100%; display:block;">
+
+    <source src="https://v1.pinimg.com/videos/mc/720p/cc/6d/7b/cc6d7b54bf18733343d1265a67a7dbe5.mp4" type="video/mp4">
+
+    Your browser does not support the video tag.
+  </video>
+</div>
+<h3>Topics to Master</h3>
+<ul>
+<li>Variables</li>
+<li>Data Types</li>
+<li>OOPs(Classes, Inheritance)</li>
+<li></li>
+
+<li>Data manipulation = Pandas + NumPy </li>
+<li>Visualization = Matplotlib</li>
+<li>Frameworks/Tools = NumPy, Pandas, Matplotlib</li>
+</ul>
+
+
+
+
+<h3>Free Resources</h3>
+<ul>
+<li>Telusko (YouTube)</li>
+<li>HackerRank Practice</li>
+</ul>
+</section>
+
+
+<section id="DSA">
+
+<h2 class="step-title">🚀 Target 2: Master DSA</h2>
+<div class="days">Duration: 2 Weeks • 3 Hours/Day</div>
+
+<!-- Small Video Preview -->
+<div style="
+  margin:20px 0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  max-width:800px;
+">
+  <video 
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    style="width:100%; display:block;">
+
+    <source src="https://v1.pinimg.com/videos/iht/expMp4/92/4e/5b/924e5bb8e68f47dfbc88e324bb23a0f0_720w.mp4" type="video/mp4">
+
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<h3>Topics to Master</h3>
+<ul>
+<li>Arrays (Lists in Python)</li>
+<li>Strings</li>
+<li>Recursion & Backtracking</li>
+<li>Linked List</li>
+<li>Stack & Queue</li>
+<li>Hashing (Super Important)</li>
+<li>Binary Search</li>
+<li>Trees (Most Asked in Product Companies)</li>
+<li>Heaps (Priority Queue)</li>
+<li>Graphs (Advanced but Important)</li>
+</ul>
+
+<h3>Free Resources</h3>
+<ul>
+<li>Telusko (YouTube)</li>
+<li>HackerRank Practice</li>
+</ul>
+
+</section>
+
+
+<section id="Machine Learning">
+<h2 class="step-title"> 🚀 Target 3: Machine Learning Fundamentals</h2>
+<div class="days">Duration: 6 Weeks • 4 Hours/Day</div>
+
+<!-- Small Video Preview -->
+<div style="
+  margin:20px 0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  max-width:800px;
+">
+  <video 
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    style="width:100%; display:block;">
+
+    <source src="https://v1.pinimg.com/videos/mc/720p/ac/78/f9/ac78f94fab7a9116beddbf0029e90320.mp4" type="video/mp4">
+
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<h3>Topics to Master</h3>
+<ul>
+<li>Supervised/unsupervised (regression/classification/clustering), scikit-learn, pipelines/SHAP</li>
+<li>Frameworks/Tools = scikit-learn 1.5, Jupyter, Kaggle</li>
+<li></li>
+<li></li>
+</ul>
+<h3>Resources</h3>
+<ul>
+<li>Telusko (YouTube)</li>
+
+
+</ul>
+</section>
+
+
+
+<section id="Deep Learning">
+<h2 class="step-title"> 🚀Target 4: Deep Learning Fundamentals</h2>
+<div class="days">Duration: 6 Weeks • 4 Hours/Day</div>
+
+<!-- Small Video Preview -->
+<div style="
+  margin:20px 0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  max-width:800px;
+">
+  <video 
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    style="width:100%; display:block;">
+
+    <source src="https://v1.pinimg.com/videos/mc/720p/4d/a9/af/4da9af701c185f587957a92fdf311266.mp4 " type="video/mp4">
+
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<h3>Topics to Master</h3>
+<ul>
+<li>Neural Networks</li>
+<li>CNN, RNN</li>
+<li>Transformers</li>
+<li>Model Optimization</li>
+<li>Frameworks/Tools = TensorFlow 2.16/Keras + PyTorch 2.4, Colab GPU</li>
+</ul>
+
+
+
+<h3>Resources</h3>
+<ul>
+<li>3Blue1Brown Neural Networks</li>
+<li>Stanford CS230</li>
+<li>PyTorch Tutorials</li>
+</ul>
+</section>
+
+<section id="LLM">
+<h2 class="step-title">🚀Target 5: Large Language Models </h2>
+<div class="days">Duration: 5 Weeks • 4 Hours/Day</div>
+
+<!-- Small Video Preview -->
+<div style="
+  margin:20px 0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  max-width:800px;
+">
+  <video 
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    style="width:100%; display:block;">
+
+    <source src="https://v1.pinimg.com/videos/iht/expMp4/8c/7f/d3/8c7fd31252f24a78b1bb8945c67a2aa3_720w.mp4" type="video/mp4">
+
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<h3>Topics</h3>
+<ul>
+<li>Transformers Architecture</li>
+<li>Fine-Tuning</li>
+<li>Prompt Engineering</li>
+<li>RAG Systems</li>
+<li>OpenAI API</li>
+<li>LangChain basics</li>
+<li>chatbot Practice</li>
+</ul>
+
+<p>Build caption generation, hashtag suggestion, content moderation systems.</p>
+
+<ul>
+<li>Karpathy GPT from scratch</li>
+<li>HuggingFace Course</li>
+<li>CS224N</li>
+</ul>
+</section>
+
+<section id="MLops">
+<h2 class="step-title">🚀Target 6: MLOps & Deployment</h2>
+<div class="days">Duration: 4 Weeks • 3-4 Hours/Day</div>
+
+<!-- Small Video Preview -->
+<div style="
+  margin:20px 0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  max-width:800px;
+">
+  <video 
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    style="width:100%; display:block;">
+
+    <source src="https://v1.pinimg.com/videos/mc/720p/fb/54/d1/fb54d1ae3ff8bc131a91c7aad8736be3.mp4" type="video/mp4">
+
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<ul>
+<li>FastAPI</li>
+<li>Docker</li>
+<li>A/B Testing</li>
+<li>Monitoring</li>
+</ul>
+
+<p>Deploy models for 2B+ users. Auto-scale. Monitor latency.</p>
+</section>
+
+<section id="VectorDatabase">
+<h2 class="step-title">🚀Target 7: Vector Databases</h2>
+<div class="days">Duration: 3 Weeks • 4 Hours/Day</div>
+
+
+<!-- Small Video Preview -->
+<div style="
+  margin:20px 0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  max-width:800px;
+">
+  <video 
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    style="width:100%; display:block;">
+
+    <source src="https://v1.pinimg.com/videos/mc/720p/d7/4b/d3/d74bd3cd8f3a7faceaae74a0e05a6283.mp4" type="video/mp4">
+
+    Your browser does not support the video tag.
+  </video>
+</div>
+<ul>
+<li>Object Detection</li>
+<li>Face Detection</li>
+<li>Action Recognition</li>
+<li>AR Filters</li>
+</ul>
+</section>
+
+<section id="AI Agents">
+<h2 class="step-title">🚀Target 8: AI Agents</h2>
+<div class="days">Duration: 3 Weeks • 3 Hours/Day</div>
+
+<!-- Small Video Preview -->
+<div style="
+  margin:20px 0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  max-width:800px;
+">
+  <video 
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    style="width:100%; display:block;">
+
+    <source src="https://v1.pinimg.com/videos/iht/expMp4/39/e7/72/39e772d55b628cd46116874a0685c6a8_720w.mp4" type="video/mp4">
+
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<ul>
+<li>Ai Agents & Saftey ethics & other AI agents</li>
+
+</ul>
+</section>
+
+<section id="Projects">
+<h2 class="step-title">🚀Target 9: Build Projects</h2>
+<div class="days">Duration: 4 Weeks</div>
+<!-- Small Video Preview -->
+<div style="
+  margin:20px 0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  max-width:800px;
+">
+  <video 
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    style="width:100%; display:block;">
+
+    <source src="https://v1.pinimg.com/videos/mc/720p/57/ef/02/57ef02cd27b812ddfb533dbdea9408df.mp4" type="video/mp4">
+
+    Your browser does not support the video tag.
+  </video>
+</div>
+<ul>
+<li>chatbot</li>
+<li></li>
+<li>LLM fine-tuning project</li>
+<li></li>
+</ul>
+
+<p> CONSISENTCY MUKYAM BIGULUUUUU.....</p>
+</section>
+<section id="Team">
+<h2 class="step-title">Mana Bandaram</h2>
+
+<div class="card">
+<div id="teamList"></div>
+
+<h3>Add Member</h3>
+<input type="text" id="newMember" placeholder="Enter Name" style="padding:8px;width:200px;">
+<button onclick="addMember()" style="padding:8px 12px;">Add</button>
+</div>
+
+<div id="progressSection" style="display:none;"></div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<script type="module">
+
+
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
+import { getDatabase, ref, set, onValue } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCHxw_7nj2-cFyxySUKj9OSoUrxI6YS7OI",
+  authDomain: "nerchukundham-frnds.firebaseapp.com",
+  databaseURL: "https://nerchukundham-frnds-default-rtdb.firebaseio.com",
+  projectId: "nerchukundham-frnds",
+  storageBucket: "nerchukundham-frnds.firebasestorage.app",
+  messagingSenderId: "492827903258",
+  appId: "1:492827903258:web:03a876c407cd5dae46d8a3"
+};
+
+const app = initializeApp(firebaseConfig);
+const database = getDatabase(app);
+
+
+
+let skills = [
+"Python",
+"Machinne Learning",
+"Deep Learning",
+"NLP & GENAI",  
+"LLMs",
+"MLOps & Deployment",
+"Vector Database",
+"AI agents",
+"Projects"
+];
+
+let team = ["VARSHII","RAMYA","KARTHEEK"];
+
+let progressData = {};
+
+function renderTeam(){
+let container=document.getElementById("teamList");
+container.innerHTML="";
+
+team.forEach(name=>{
+if(!progressData[name]){
+progressData[name]={};
+skills.forEach(skill=>progressData[name][skill]=0);
+}
+
+let div=document.createElement("div");
+div.className="card";
+div.innerHTML="<b>"+name+"</b>";
+div.style.cursor="pointer";
+div.onclick=()=>openProgress(name);
+container.appendChild(div);
+});
+}
+
+function openProgress(name){
+let section=document.getElementById("progressSection");
+section.style.display="block";
+section.innerHTML="<h3>"+name+"'s Progress</h3>";
+
+skills.forEach(skill=>{
+section.innerHTML+=`
+<div style="margin-bottom:20px;">
+<b>${skill}</b>
+<div style="background:#1e293b;height:18px;border-radius:20px;overflow:hidden;margin-top:6px;">
+<div id="${name+skill}" style="height:100%;background:#22c55e;width:${progressData[name][skill]}%;text-align:center;font-size:12px;line-height:18px;">
+${progressData[name][skill]}%
+</div>
+</div>
+<input type="range" min="0" max="100" value="${progressData[name][skill]}" 
+oninput="updateProgress('${name}','${skill}',this.value)"
+style="margin-top:6px;padding:6px;width:70px;"> %
+</div>
+`;
+});
+}
+
+
+const userRef = ref(database, "teamProgress/" + name);
+
+onValue(userRef, (snapshot) => {
+  const data = snapshot.val();
+  if(data){
+    Object.keys(data).forEach(skill => {
+
+      progressData[name][skill] = data[skill];
+
+      let bar = document.getElementById(name+skill);
+      if(bar){
+        bar.style.width = data[skill] + "%";
+        bar.innerText = data[skill] + "%";
+      }
+    });
+  }
+});
+
+function updateProgress(name,skill,value){
+  progressData[name][skill]=value;
+
+  let bar=document.getElementById(name+skill);
+  bar.style.width=value+"%";
+  bar.innerText=value+"%";
+
+
+}
+
+function addMember(){
+  let name=document.getElementById("newMember").value;
+  if(name){
+    team.push(name.toUpperCase());
+
+
+    renderTeam();
+  }
+}
+
+
+renderTeam();
+
+</script>
+
+</body>
+</html> 
